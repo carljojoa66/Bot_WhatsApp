@@ -43,7 +43,7 @@ export const createProposalFlows = (
             )
             if (!isValid) return
             await state.update<ConversationState>({ advisorName: ctx.body.trim() })
-            await gotoFlow(askClientFlow)
+            return gotoFlow(askClientFlow)
         },
     )
 
@@ -60,7 +60,7 @@ export const createProposalFlows = (
             )
             if (!isValid) return
             await state.update<ConversationState>({ clientName: ctx.body.trim() })
-            await gotoFlow(askPositionFlow)
+            return gotoFlow(askPositionFlow)
         },
     )
 
@@ -77,7 +77,7 @@ export const createProposalFlows = (
             )
             if (!isValid) return
             await state.update<ConversationState>({ position: ctx.body.trim() })
-            await gotoFlow(askCompanyFlow)
+            return gotoFlow(askCompanyFlow)
         },
     )
 
@@ -94,7 +94,7 @@ export const createProposalFlows = (
             )
             if (!isValid) return
             await state.update<ConversationState>({ company: ctx.body.trim() })
-            await gotoFlow(askAddressFlow)
+            return gotoFlow(askAddressFlow)
         },
     )
 
@@ -111,7 +111,7 @@ export const createProposalFlows = (
             )
             if (!isValid) return
             await state.update<ConversationState>({ address: ctx.body.trim() })
-            await gotoFlow(askConsumptionFlow)
+            return gotoFlow(askConsumptionFlow)
         },
     )
 
@@ -125,11 +125,10 @@ export const createProposalFlows = (
                 await flowDynamic(
                     'Por favor ingresa un número válido mayor a 0 para el consumo promedio mensual (kWh).',
                 )
-                await gotoFlow(askConsumptionFlow)
-                return
+                return gotoFlow(askConsumptionFlow)
             }
             await state.update<ConversationState>({ averageConsumption: ctx.body.trim() })
-            await gotoFlow(askCostFlow)
+            return gotoFlow(askCostFlow)
         },
     )
 
@@ -139,11 +138,10 @@ export const createProposalFlows = (
         async (ctx, { state, gotoFlow, flowDynamic }) => {
             if (Number.isNaN(Number.parseFloat(ctx.body.replace(',', '.')))) {
                 await flowDynamic('Por favor ingresa un número válido mayor a 0 para el costo kWh.')
-                await gotoFlow(askCostFlow)
-                return
+                return gotoFlow(askCostFlow)
             }
             await state.update<ConversationState>({ costPerKwh: ctx.body.trim() })
-            await gotoFlow(askStratumFlow)
+            return gotoFlow(askStratumFlow)
         },
     )
 
@@ -161,11 +159,10 @@ export const createProposalFlows = (
             const parsed = Number.parseInt(ctx.body, 10)
             if (!Number.isInteger(parsed) || parsed < 1 || parsed > 6) {
                 await flowDynamic('Por favor elige un estrato válido (1-6).')
-                await gotoFlow(askStratumFlow)
-                return
+                return gotoFlow(askStratumFlow)
             }
             await state.update<ConversationState>({ stratum: ctx.body.trim() })
-            await gotoFlow(processProposalFlow)
+            return gotoFlow(processProposalFlow)
         },
     )
 
@@ -189,12 +186,11 @@ export const createProposalFlows = (
 
             await provider.sendMessage(ctx.from, '', { media: result.documentPath })
             await flowDynamic('Propuesta generada y almacenada correctamente.')
-            await gotoFlow(askAnotherFlow)
+            return gotoFlow(askAnotherFlow)
         } catch (error) {
             if (error instanceof ValidationError) {
                 await flowDynamic(error.message)
-                await gotoFlow(askAdvisorFlow)
-                return
+                return gotoFlow(askAdvisorFlow)
             }
             const appError = error instanceof AppError ? error : undefined
             logger.error('Error generating proposal', { error })
@@ -202,7 +198,7 @@ export const createProposalFlows = (
                 appError?.message ??
                     'Ocurrió un error inesperado al procesar la propuesta. Inténtalo de nuevo.',
             )
-            await gotoFlow(options.getWelcomeFlow())
+            return gotoFlow(options.getWelcomeFlow())
         }
     })
 
@@ -212,11 +208,10 @@ export const createProposalFlows = (
         async (ctx, { gotoFlow, flowDynamic }) => {
             if (ctx.body.toLowerCase().includes('si')) {
                 await flowDynamic('Entendido, comenzamos de nuevo.')
-                await gotoFlow(askAdvisorFlow)
-                return
+                return gotoFlow(askAdvisorFlow)
             }
             await flowDynamic('¡Hasta luego! Si necesitas algo más, escríbeme.')
-            await gotoFlow(options.getWelcomeFlow())
+            return gotoFlow(options.getWelcomeFlow())
         },
     )
 

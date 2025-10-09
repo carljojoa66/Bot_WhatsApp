@@ -5,21 +5,23 @@ import { createExportFlow } from './exportFlow.js'
 import { createNavigationFlow } from './navigationFlow.js'
 
 export const buildFlows = (dependencies: FlowDependencies): Flow[] => {
-    let welcomeFlow: Flow
+    const flowRegistry: { welcome?: Flow } = {}
 
     const proposalFlows = createProposalFlows(dependencies, {
-        getWelcomeFlow: () => welcomeFlow,
+        getWelcomeFlow: () => flowRegistry.welcome!,
     })
 
     const exportFlow = createExportFlow(dependencies)
 
-    welcomeFlow = createWelcomeFlow({
+    const welcomeFlow = createWelcomeFlow({
         getProposalEntry: () => proposalFlows.askAdvisorFlow,
         getExportFlow: () => exportFlow,
     })
 
+    flowRegistry.welcome = welcomeFlow
+
     const navigationFlow = createNavigationFlow({
-        getWelcomeFlow: () => welcomeFlow,
+        getWelcomeFlow: () => flowRegistry.welcome!,
     })
 
     return [

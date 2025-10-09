@@ -12,5 +12,5 @@ export const createNavigationFlow = (options: NavigationFlowOptions): Flow =>
     addKeyword<Provider, Database>(['cancelar', 'volver', 'menu'])
         .addAnswer('Regresando al menú principal.')
         .addAction(async (_ctx, { gotoFlow }) => {
-            await gotoFlow(options.getWelcomeFlow())
+            return gotoFlow(options.getWelcomeFlow())
         })
