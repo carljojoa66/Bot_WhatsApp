@@ -21,15 +21,13 @@ export const createWelcomeFlow = (options: WelcomeFlowOptions): Flow => {
             { capture: true },
             async (ctx, { gotoFlow, flowDynamic }) => {
                 if (ctx.body === '1') {
-                    await gotoFlow(options.getProposalEntry())
-                    return
+                    return gotoFlow(options.getProposalEntry())
                 }
                 if (ctx.body === '2') {
-                    await gotoFlow(options.getExportFlow())
-                    return
+                    return gotoFlow(options.getExportFlow())
                 }
                 await flowDynamic('Opción no válida. Por favor responde con 1 o 2.')
-                await gotoFlow(welcomeFlow)
+                return gotoFlow(welcomeFlow)
             },
         )
 
