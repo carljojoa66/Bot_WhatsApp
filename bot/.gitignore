@@ -1,0 +1,15 @@
+dist/*
+node_modules
+.env
+
+*_sessions
+*tokens
+.wwebjs*
+
+*.log
+*qr.png
+
+venv/
+*.db
+export_*.xlsx
+bot_sessions/

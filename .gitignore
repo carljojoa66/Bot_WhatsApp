@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.pytest_cache/
+
+# Excel
+*.xlsm.tmp
+~$*.xlsm
+*.xlsx.tmp
+~$*.xlsx
+
+# Logs
+*.log
+logs/
+
+# Builderbot runtime artifacts
+bot_sessions/
+bot.qr.png
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Outputs
+propuestas preliminares/
+output/
