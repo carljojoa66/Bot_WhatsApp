@@ -1,15 +1,15 @@
 [
   {
-    "ref": "6d443b0f-da4a-4134-a528-0f295e3f083e",
-    "keyword": "bcba8ba848e8141e3cf7d1a7be233ee6",
+    "ref": "2b03f053-55d6-400a-b4a4-95eab4f0d698",
+    "keyword": "9f11d9bc2a536e308da48102b95660c9",
     "answer": "Hola",
     "options": {},
     "from": "573157223969",
     "refSerialize": "c22e4066d61d81721def9b25d8a397e8"
   },
   {
-    "ref": "ans_5ace9d63-3721-4da1-b020-b3a2a8d4b0e7",
-    "keyword": "key_dac2aeaa-578e-477a-b4bc-c6588b030e88",
+    "ref": "ans_e16fd0cb-5b57-45fa-8c39-26e3d153b022",
+    "keyword": "key_e6310a51-bcdd-4b96-8066-cbd4199f4915",
     "answer": "__call_action__",
     "options": {
       "media": null,
@@ -23,12 +23,12 @@
       "keyword": {},
       "callback": true
     },
-    "refSerialize": "f7759c1a10a2e374c092e58396588e7e",
+    "refSerialize": "0e5a1dc8b5086f138190fc01f261b4a3",
     "from": "573157223969"
   },
   {
-    "ref": "ans_7bb58be2-2b96-4077-ab02-43db0a3c0b07",
-    "keyword": "ans_5ace9d63-3721-4da1-b020-b3a2a8d4b0e7",
+    "ref": "ans_883108b5-dcdd-4390-bad9-926e1aa74708",
+    "keyword": "ans_e16fd0cb-5b57-45fa-8c39-26e3d153b022",
     "answer": "🙌 ¡Hola! Bienvenido al *Sistema de Cotizaciones*",
     "options": {
       "media": null,
@@ -42,12 +42,12 @@
       "keyword": {},
       "callback": false
     },
-    "refSerialize": "39690d258be44b459bb47f431fd89516",
+    "refSerialize": "72a9321f338c2661f181f9725dc27266",
     "from": "573157223969"
   },
   {
-    "ref": "ans_b7fa8b7e-3f37-400c-96db-e5f8050d4a4a",
-    "keyword": "ans_7bb58be2-2b96-4077-ab02-43db0a3c0b07",
+    "ref": "ans_3026c44e-cdb6-4d66-a178-76bbb25e8d1e",
+    "keyword": "ans_883108b5-dcdd-4390-bad9-926e1aa74708",
     "answer": "🎯 *Herramienta profesional para el área de ventas*\n\n🚀 *Funcionalidades:*\n• Generación automática de cotización utilizando plantillas de excel\n• Generación de propuestas en formato pdf\n\n👨‍💼 *Dirigido a:* Ejecutivos de ventas, asesores comerciales y equipos comerciales",
     "options": {
       "media": null,
@@ -61,12 +61,12 @@
       "keyword": {},
       "callback": false
     },
-    "refSerialize": "bd0e738fc0c024578210611cccd28aa7",
+    "refSerialize": "aace467bc6857eaf183062ed8aed0ade",
     "from": "573157223969"
   },
   {
-    "ref": "ans_d116efd6-654e-403a-bc9d-9a96cffe7601",
-    "keyword": "ans_b7fa8b7e-3f37-400c-96db-e5f8050d4a4a",
+    "ref": "ans_e08a65c0-8fbe-4635-aa5e-e0d0347cf8a3",
+    "keyword": "ans_3026c44e-cdb6-4d66-a178-76bbb25e8d1e",
     "answer": "📋 *Opciones Disponibles:*\n\n👉 *propuesta* - Para generar cotización\n👉 *ayuda* - Para guía de uso\n\n💡 *Consejo:* Escribe \"propuesta\" para comenzar con tu primera cotización profesional.",
     "options": {
       "media": null,
@@ -78,7 +78,7 @@
       "ref": null,
       "nested": [
         {
-          "ref": "key_ad4930f2-f2d7-4557-996d-07dc57a00222",
+          "ref": "key_0a5a82e4-bdf9-43d0-85a6-3c596b897851",
           "keyword": [
             "propuesta",
             "proposal",
@@ -92,8 +92,8 @@
           "refSerialize": "39116445587eab6156236c19cfb60b84"
         },
         {
-          "ref": "ans_f0e01176-3f9b-4825-9909-c00a347e84b9",
-          "keyword": "key_ad4930f2-f2d7-4557-996d-07dc57a00222",
+          "ref": "ans_8b8ab58f-873c-480f-9ead-ff9f8c0c71c3",
+          "keyword": "key_0a5a82e4-bdf9-43d0-85a6-3c596b897851",
           "answer": "💼 *GENERADOR DE PROPUESTAS COMERCIALES*\n\n💡 *Nota:* Escribe \"terminar\" en cualquier momento para cancelar la cotización.",
           "options": {
             "media": null,
@@ -107,11 +107,11 @@
             "keyword": {},
             "callback": true
           },
-          "refSerialize": "1589f3360d36b129d7ca0c16355ca05d"
+          "refSerialize": "27e1458dbca8872e6ef9b1b212bd9f54"
         },
         {
-          "ref": "ans_4210eb33-a7cd-422d-9582-e9891fc777e8",
-          "keyword": "ans_f0e01176-3f9b-4825-9909-c00a347e84b9",
+          "ref": "ans_37264ab4-2e2b-44d5-97b5-ef10076f4e82",
+          "keyword": "ans_8b8ab58f-873c-480f-9ead-ff9f8c0c71c3",
           "answer": "👤 *Paso 1:* ¿Cuál es el nombre completo del cliente?\n",
           "options": {
             "media": null,
@@ -125,11 +125,11 @@
             "keyword": {},
             "callback": true
           },
-          "refSerialize": "7f658e78e8e49d884aab74d3aaaa6deb"
+          "refSerialize": "15aa56246ea878a99e77e7b77b288cdc"
         },
         {
-          "ref": "ans_0fa3cd91-8868-4f44-8f47-ddc1ce1e4df1",
-          "keyword": "ans_4210eb33-a7cd-422d-9582-e9891fc777e8",
+          "ref": "ans_05a4cc6e-cc82-45a6-83a6-c195b7134d46",
+          "keyword": "ans_37264ab4-2e2b-44d5-97b5-ef10076f4e82",
           "answer": "💼 *Paso 2:* ¿Cuál es el cargo o posición del cliente en la empresa?",
           "options": {
             "media": null,
@@ -143,11 +143,11 @@
             "keyword": {},
             "callback": true
           },
-          "refSerialize": "fe913657a7a6c229dbf3c410350b4c21"
+          "refSerialize": "b0c96386cf634f7b7e7009a11272e509"
         },
         {
-          "ref": "ans_fbdbf717-944c-470c-a88c-eb39297c6a8e",
-          "keyword": "ans_0fa3cd91-8868-4f44-8f47-ddc1ce1e4df1",
+          "ref": "ans_a00bcba2-7c55-4ceb-a7a2-bbe81a8da606",
+          "keyword": "ans_05a4cc6e-cc82-45a6-83a6-c195b7134d46",
           "answer": "🏢 *Paso 3:* ¿Cuál es el nombre de la empresa del cliente?",
           "options": {
             "media": null,
@@ -161,11 +161,11 @@
             "keyword": {},
             "callback": true
           },
-          "refSerialize": "994f91c054c384034659e9b96d4afbab"
+          "refSerialize": "0b4c5fc9c42ff4c2813363eca30179de"
         },
         {
-          "ref": "ans_55d1d2d7-d427-4414-b955-2c5dbef6f520",
-          "keyword": "ans_fbdbf717-944c-470c-a88c-eb39297c6a8e",
+          "ref": "ans_955a0313-c626-4988-83bb-6908e16d1e19",
+          "keyword": "ans_a00bcba2-7c55-4ceb-a7a2-bbe81a8da606",
           "answer": "⚡ *Paso 4:* Información Energética\n\n¿Cuál es el consumo promedio mensual en kWh?\n(Puedes encontrar este dato en la factura de energía del cliente)",
           "options": {
             "media": null,
@@ -179,11 +179,11 @@
             "keyword": {},
             "callback": true
           },
-          "refSerialize": "09c232c17c19450b88d6e2e48ed236b9"
+          "refSerialize": "b6f1d615ab184eadf4c248a2de6d3d9d"
         },
         {
-          "ref": "ans_6d9e4ea2-20b6-416a-8c0e-8800641a324e",
-          "keyword": "ans_55d1d2d7-d427-4414-b955-2c5dbef6f520",
+          "ref": "ans_6efb0963-0fd7-4ec8-b06e-90a8591236c7",
+          "keyword": "ans_955a0313-c626-4988-83bb-6908e16d1e19",
           "answer": "💰 *Paso 5:* Costo Energético Actual\n\n¿Cuál es el costo por kWh en la factura actual?\n(Valor en pesos colombianos, ejemplo: 850)",
           "options": {
             "media": null,
@@ -197,11 +197,11 @@
             "keyword": {},
             "callback": true
           },
-          "refSerialize": "b281589718217e61ae27484126bd3654"
+          "refSerialize": "15a8d07990949b9464e2085cb5658e0c"
         },
         {
-          "ref": "ans_ba3676ab-c54e-4b79-b20d-414f59ba5dd2",
-          "keyword": "ans_6d9e4ea2-20b6-416a-8c0e-8800641a324e",
+          "ref": "ans_f4669474-f668-4355-8ed8-ffe865980f90",
+          "keyword": "ans_6efb0963-0fd7-4ec8-b06e-90a8591236c7",
           "answer": "🏠 *Paso 6:* Estrato Socioeconómico\n\nSelecciona el estrato para calcular tarifas y beneficios:\n\nElige el estrato:\n1. Estrato 1\n2. Estrato 2\n3. Estrato 3\n4. Estrato 4\n5. Estrato 5\n6. Estrato 6\n\nResponde con el número (1-6):",
           "options": {
             "media": null,
@@ -215,11 +215,11 @@
             "keyword": {},
             "callback": true
           },
-          "refSerialize": "d55137cf22eee7e5956a6fcba5d2f490"
+          "refSerialize": "dd78f1b8441630e244f0f3c507429d91"
         },
         {
-          "ref": "ans_d2881853-34a9-4646-a9c4-1ea76309a24d",
-          "keyword": "ans_ba3676ab-c54e-4b79-b20d-414f59ba5dd2",
+          "ref": "ans_f8807cdb-788f-46ce-8669-b227a2c1ae46",
+          "keyword": "ans_f4669474-f668-4355-8ed8-ffe865980f90",
           "answer": "__call_action__",
           "options": {
             "media": null,
@@ -233,11 +233,11 @@
             "keyword": {},
             "callback": true
           },
-          "refSerialize": "e546c4fae6a9e44da52fcc9afb40f5e4"
+          "refSerialize": "a4e1bff6b63de25665cc02a6c6612ab6"
         },
         {
-          "ref": "ans_e5b115ce-b29f-41fc-93c0-0f47a235d063",
-          "keyword": "ans_d2881853-34a9-4646-a9c4-1ea76309a24d",
+          "ref": "ans_1edecaac-efc4-40b4-9ad8-60cd152be222",
+          "keyword": "ans_f8807cdb-788f-46ce-8669-b227a2c1ae46",
           "answer": "🎯 *¿QUÉ SIGUE?*\n\n¿Te gustaría generar otra propuesta comercial?\n\nResponde:\n• *\"si\"* - Para crear una nueva cotización\n• *\"no\"* - Para finalizar la sesión\n\n💡 También puedes escribir \"ayuda\" para más opciones.",
           "options": {
             "media": null,
@@ -251,10 +251,10 @@
             "keyword": {},
             "callback": true
           },
-          "refSerialize": "2032eda6f2d49b1788a0721969142626"
+          "refSerialize": "d4dd88f444e53a62b99a6d381d204820"
         },
         {
-          "ref": "key_b595b484-c427-4181-a322-d957f6ddf09d",
+          "ref": "key_11a410a9-6cd4-4d42-824c-17e136fd3304",
           "keyword": [
             "ayuda",
             "help",
@@ -272,8 +272,8 @@
           "refSerialize": "762c37e40b60fe6cbddff06dae89ab98"
         },
         {
-          "ref": "ans_5be6beef-22ed-4f1f-bc84-9b31c67a183c",
-          "keyword": "key_b595b484-c427-4181-a322-d957f6ddf09d",
+          "ref": "ans_451be2c9-7013-4a6a-9e95-aac021de960f",
+          "keyword": "key_11a410a9-6cd4-4d42-824c-17e136fd3304",
           "answer": "📚 *Guía de Uso del Sistema de Cotizaciones*",
           "options": {
             "media": null,
@@ -287,11 +287,11 @@
             "keyword": {},
             "callback": false
           },
-          "refSerialize": "b24fb6290b438cfba159d7fde9129b83"
+          "refSerialize": "b0784e0a993e7ea7055c686e38cf09e8"
         },
         {
-          "ref": "ans_74ce5731-7469-41ec-b5e5-28c34e5a34bd",
-          "keyword": "ans_5be6beef-22ed-4f1f-bc84-9b31c67a183c",
+          "ref": "ans_2232cbf9-5f8a-444a-89bf-78c24f62fa02",
+          "keyword": "ans_451be2c9-7013-4a6a-9e95-aac021de960f",
           "answer": "🎯 *Cómo usar esta herramienta:*\n\n1️⃣ *Inicio:* Escribe \"hola\" para ver el menú principal\n2️⃣ *Cotización:* Escribe \"propuesta\" para generar una cotización\n3️⃣ *Datos:* Proporciona la información que te solicite el sistema\n4️⃣ *Resultado:* Recibe tu propuesta profesional generada automáticamente\n\n💡 *Consejos para mejores resultados:*\n• Ten a mano la factura de energía del cliente\n• Verifica que los datos sean exactos\n• El sistema calcula automáticamente los ahorros",
           "options": {
             "media": null,
@@ -305,11 +305,11 @@
             "keyword": {},
             "callback": false
           },
-          "refSerialize": "c0b07b396412be81a757297cb9deaf42"
+          "refSerialize": "defd8bbde6c7cbe3cad7c8c8929c9c9b"
         },
         {
-          "ref": "ans_1eac80fc-52fe-4976-9a4e-4e5d2135a587",
-          "keyword": "ans_74ce5731-7469-41ec-b5e5-28c34e5a34bd",
+          "ref": "ans_b495a232-0337-4d83-a98d-0599847bee53",
+          "keyword": "ans_2232cbf9-5f8a-444a-89bf-78c24f62fa02",
           "answer": "📋 *Información que necesitas:*\n\n• Nombre completo del cliente\n• Cargo o posición en la empresa\n• Nombre de la empresa\n• Consumo promedio mensual (kWh)\n• Costo por kWh en la factura\n• Estrato socioeconómico (1-6)\n\n⚡ *Proceso:*\nEl sistema te guiará paso a paso para recopilar toda la información necesaria.",
           "options": {
             "media": null,
@@ -323,11 +323,11 @@
             "keyword": {},
             "callback": false
           },
-          "refSerialize": "8617c1b4213a74ad4620bf03b4890f14"
+          "refSerialize": "50e4b004fc0e530d21e1e28e1802df41"
         },
         {
-          "ref": "ans_2d11b1c2-a4e4-49f0-bcb7-2fc3abff0931",
-          "keyword": "ans_1eac80fc-52fe-4976-9a4e-4e5d2135a587",
+          "ref": "ans_57e13380-6d6d-4283-9a3c-02f6f0623f99",
+          "keyword": "ans_b495a232-0337-4d83-a98d-0599847bee53",
           "answer": "🔄 *Comandos disponibles:*\n\n• *hola* - Ver menú principal\n• *propuesta* - Generar nueva cotización\n• *ayuda* - Ver esta guía\n• *terminar* - Cancelar cotización en curso\n\n💼 *Resultado:*\nRecibirás un documento profesional listo para presentar al cliente.\n\n❓ *¿Necesitas más información?*\nEscribe \"hola\" para volver al menú principal.",
           "options": {
             "media": null,
@@ -341,97 +341,13 @@
             "keyword": {},
             "callback": false
           },
-          "refSerialize": "9f11d9bc2a536e308da48102b95660c9"
+          "refSerialize": "e6400ba04726062761abda15791984a6"
         }
       ],
       "keyword": {},
       "callback": false
     },
-    "refSerialize": "d018e7b2f0d1057f1c42db6790fc882a",
-    "from": "573157223969"
-  },
-  {
-    "ref": "0110ed22-d1dc-41c9-8c91-08fbf62dde51",
-    "keyword": "d018e7b2f0d1057f1c42db6790fc882a",
-    "answer": "Ayuda",
-    "options": {},
-    "from": "573157223969",
-    "refSerialize": "6f1c8ec9910afc8ad71c026ec0c69f3d"
-  },
-  {
-    "ref": "ans_5be6beef-22ed-4f1f-bc84-9b31c67a183c",
-    "keyword": "key_b595b484-c427-4181-a322-d957f6ddf09d",
-    "answer": "📚 *Guía de Uso del Sistema de Cotizaciones*",
-    "options": {
-      "media": null,
-      "buttons": [],
-      "capture": false,
-      "child": null,
-      "delay": 0,
-      "idle": null,
-      "ref": null,
-      "nested": [],
-      "keyword": {},
-      "callback": false
-    },
-    "refSerialize": "b24fb6290b438cfba159d7fde9129b83",
-    "from": "573157223969"
-  },
-  {
-    "ref": "ans_74ce5731-7469-41ec-b5e5-28c34e5a34bd",
-    "keyword": "ans_5be6beef-22ed-4f1f-bc84-9b31c67a183c",
-    "answer": "🎯 *Cómo usar esta herramienta:*\n\n1️⃣ *Inicio:* Escribe \"hola\" para ver el menú principal\n2️⃣ *Cotización:* Escribe \"propuesta\" para generar una cotización\n3️⃣ *Datos:* Proporciona la información que te solicite el sistema\n4️⃣ *Resultado:* Recibe tu propuesta profesional generada automáticamente\n\n💡 *Consejos para mejores resultados:*\n• Ten a mano la factura de energía del cliente\n• Verifica que los datos sean exactos\n• El sistema calcula automáticamente los ahorros",
-    "options": {
-      "media": null,
-      "buttons": [],
-      "capture": false,
-      "child": null,
-      "delay": 0,
-      "idle": null,
-      "ref": null,
-      "nested": [],
-      "keyword": {},
-      "callback": false
-    },
-    "refSerialize": "c0b07b396412be81a757297cb9deaf42",
-    "from": "573157223969"
-  },
-  {
-    "ref": "ans_1eac80fc-52fe-4976-9a4e-4e5d2135a587",
-    "keyword": "ans_74ce5731-7469-41ec-b5e5-28c34e5a34bd",
-    "answer": "📋 *Información que necesitas:*\n\n• Nombre completo del cliente\n• Cargo o posición en la empresa\n• Nombre de la empresa\n• Consumo promedio mensual (kWh)\n• Costo por kWh en la factura\n• Estrato socioeconómico (1-6)\n\n⚡ *Proceso:*\nEl sistema te guiará paso a paso para recopilar toda la información necesaria.",
-    "options": {
-      "media": null,
-      "buttons": [],
-      "capture": false,
-      "child": null,
-      "delay": 0,
-      "idle": null,
-      "ref": null,
-      "nested": [],
-      "keyword": {},
-      "callback": false
-    },
-    "refSerialize": "8617c1b4213a74ad4620bf03b4890f14",
-    "from": "573157223969"
-  },
-  {
-    "ref": "ans_2d11b1c2-a4e4-49f0-bcb7-2fc3abff0931",
-    "keyword": "ans_1eac80fc-52fe-4976-9a4e-4e5d2135a587",
-    "answer": "🔄 *Comandos disponibles:*\n\n• *hola* - Ver menú principal\n• *propuesta* - Generar nueva cotización\n• *ayuda* - Ver esta guía\n• *terminar* - Cancelar cotización en curso\n\n💼 *Resultado:*\nRecibirás un documento profesional listo para presentar al cliente.\n\n❓ *¿Necesitas más información?*\nEscribe \"hola\" para volver al menú principal.",
-    "options": {
-      "media": null,
-      "buttons": [],
-      "capture": false,
-      "child": null,
-      "delay": 0,
-      "idle": null,
-      "ref": null,
-      "nested": [],
-      "keyword": {},
-      "callback": false
-    },
-    "refSerialize": "9f11d9bc2a536e308da48102b95660c9",
+    "refSerialize": "0ddb3e6efd9c7e74441df68cdf276e42",
     "from": "573157223969"
   }
 ]
